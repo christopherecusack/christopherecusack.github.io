@@ -23,6 +23,8 @@ menuIcon.onclick = () => {
 
 links.forEach(link => {
     link.onclick = () => {
+        console.log('nav click');
+        
         removeMenu();
     }
 });

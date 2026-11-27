@@ -5,6 +5,8 @@ export const init = () => {
     const audioButton = $('.header i.bx');
     const equaliser = $('.equaliser-container');
     const audio = $('#audio');
+    const speaker = $('#speaker');
+    let monitorScroll = false;
 
     if (!audioButton)
         return;
@@ -18,9 +20,11 @@ export const init = () => {
         musicMuted = !musicMuted;
     }
 
-    document.addEventListener('click', musicPlay);
+    // document.addEventListener('click', musicPlay);
+    musicPlay();
 
     function musicPlay() {
+        speaker.classList.toggle('hide');
         $('#audio').play();
         audioButton.classList.toggle('bx-volume-mute');
         equaliser.classList.toggle('hide');

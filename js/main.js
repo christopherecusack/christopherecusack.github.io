@@ -3,6 +3,9 @@ import * as StudentService from './services/student.service.js';
 import * as Contact from './contact.js';
 import { init } from './audio.js';
 
+console.log('main');
+
+
 const studentLinks = $('#student-sites');
 const pager = $('#pager');
 const siteFilter = $('#site-filter');
@@ -11,6 +14,8 @@ let studentLinkData = StudentService.getSites({ skip: 0 });
 let search = '';
 
 const loadStudentSites = () => {
+    console.log('load students');
+    
     studentLinks.innerHTML = '';
 
     for (const site of studentLinkData.students) {

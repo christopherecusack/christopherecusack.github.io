@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christopher Cusack</title>
+    <script src="js/app.js" defer type="module"></script>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/latest.css" />
+    <link rel="icon" type="image/x-icon" href="/img/favicon-32.png" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header sticky">
+      <a href="" class="logo"
+        >Christopher<span>.</span><span class="animate" style="--i: 1"></span>
+      </a>
+      <div class="bx bx-menu" id="menu-icon">
+        <span class="animate" style="--i: 2"></span>
+      </div>
+      <nav class="navbar">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#students">Students</a>
+        <a href="latest.html" class="active">Latest</a>
+        <a href="index.html#contact">Contact</a>
+
+        <span class="active-nav"></span>
+        <span class="animate" style="--i: 2"></span>
+      </nav>
+    </header>
+
+    <section class="blog-section">
+      <div class="blog-header">
+        <div>
+          <div class="section-eyebrow">THOUGHTS & EXPERIENCES</div>
+          <h1>Insights & Articles</h1>
+          <p>
+            Exploring software architecture, development, cloud infrastructure
+            and everything in between.
+          </p>
+        </div>
+      </div>
+
+      <!-- Featured article -->
+      <article class="blog-featured">
+        <div class="featured-content">
+          <span class="blog-category">FEATURED</span>
+          <h2>Building Better Software Through Architecture</h2>
+          <p>
+            Thoughts on designing scalable, maintainable enterprise applications
+            and the decisions that make a difference.
+          </p>
+          <div class="blog-meta">
+            <span>November 20, 2026</span>
+            <span>8 min read</span>
+          </div>
+          <a href="/blog/building-better-software.html" class="blog-link">
+            Read Article <span>→</span>
+          </a>
+        </div>
+        <div class="featured-visual">
+          <div class="visual-icon">⌘</div>
+        </div>
+      </article>
+
+      <!-- Article list -->
+      <div class="blog-list-header">
+        <h2>Latest Articles</h2>
+        <a href="/blog/">View all articles →</a>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-card-visual visual-blue">
+            <span>DEVOPS</span>
+            <div class="visual-icon">⚙</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-card-meta">
+              <span>November 15, 2026</span>
+              <span>6 min read</span>
+            </div>
+            <h3>
+              <a href="/blog/azure-devops.html">
+                Improving Azure DevOps Pipelines
+              </a>
+            </h3>
+            <p>
+              Practical approaches to build automation, deployment strategies
+              and CI/CD reliability.
+            </p>
+            <a href="/blog/azure-devops.html" class="blog-read-more"
+              >Read article →</a
+            >
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card-visual visual-purple">
+            <span>ARCHITECTURE</span>
+            <div class="visual-icon">⌘</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-card-meta">
+              <span>November 10, 2026</span>
+              <span>9 min read</span>
+            </div>
+            <h3>
+              <a href="/blog/software-architecture.html">
+                Designing Maintainable Applications
+              </a>
+            </h3>
+            <p>
+              Exploring architectural patterns and the trade-offs involved in
+              enterprise systems.
+            </p>
+            <a href="/blog/software-architecture.html" class="blog-read-more"
+              >Read article →</a
+            >
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-card-visual visual-green">
+            <span>CLOUD</span>
+            <div class="visual-icon">☁</div>
+          </div>
+          <div class="blog-card-content">
+            <div class="blog-card-meta">
+              <span>November 5, 2026</span>
+              <span>5 min read</span>
+            </div>
+            <h3>
+              <a href="/blog/cloud-infrastructure.html">
+                Cloud Infrastructure Lessons
+              </a>
+            </h3>
+            <p>
+              Lessons from building and operating production cloud environments.
+            </p>
+            <a href="/blog/cloud-infrastructure.html" class="blog-read-more"
+              >Read article →</a
+            >
+          </div>
+        </article>
+      </div>
+    </section>
+  </body>
+</html>
