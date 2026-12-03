@@ -737,7 +737,7 @@ section:nth-child(even) .animate.scroll,
 
 .calendly-logo {
     margin-top: 20px;
-    width: 10%;
+    width: 75px;
 }
 
 @media (max-width: 1200px) {
@@ -767,9 +767,7 @@ section:nth-child(even) .animate.scroll,
         padding: 2rem 4%;
     }
 
-    .calendly-logo {
-        width: 25%;
-    }
+   
 }
 
 @media (max-width: 1100px) {
@@ -886,9 +884,7 @@ section:nth-child(even) .animate.scroll,
         height: 38px;
     }
 
-    .calendly-logo {
-        width: 50%;
-    }
+  
 }
 
 @media (max-width: 462px) {
